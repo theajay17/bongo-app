@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Bongo — Gay dating & chat — private, safe and nearby" width="100%"/></p>
+<p align="center"><img src="assets/banner.svg" alt="Bongo: Gay Dating & Chat — Private, safe & nearby — chat, matches and calls (18+)" width="100%"/></p>
 <p align="center"><a href="https://play.google.com/store/apps/details?id=com.bongodating.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="72"/></a></p>
 <p align="center"><img src="https://img.shields.io/badge/status-live_on_Google_Play-22c55e?style=flat-square" alt="status"/> <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/> <img src="https://img.shields.io/badge/source-private-555?style=flat-square&logo=github" alt="source private"/> <img src="https://img.shields.io/badge/by-AJAY_LABs-111?style=flat-square" alt="AJAY LABs"/></p>
 ---
@@ -31,13 +31,13 @@ Bongo is a dating and chat app for gay, bi and queer men (18+). It's built priva
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="https://play-lh.googleusercontent.com/nNfyiINQUlApFus-Xj9yiooZqyWtwO-XItibBpl_qFZKGgPAwtN_z8tUYc5vfwb-W_3x9etmLXBkfaUBbYf6TQ=w400" width="200" alt="Bongo screenshot 1"/>
-  <img src="https://play-lh.googleusercontent.com/kx6DTuegtXwErsHDJuWw4BYjh5i2dEY9iEbM_jIA4TG_npcRY9IISqguI2FI_yIAK0OwMR64tUMLgl9LGU3AHw=w400" width="200" alt="Bongo screenshot 2"/>
-  <img src="https://play-lh.googleusercontent.com/6JGif4fOlpGpecrvn95QuoCFs3jqvtjcBlh-81p-Pzleqlz0eaUkqUKGgkkLcZfTfaMKS-F16cuA4ZHYwi6LKQ=w400" width="200" alt="Bongo screenshot 3"/>
+  <img src="https://play-lh.googleusercontent.com/nNfyiINQUlApFus-Xj9yiooZqyWtwO-XItibBpl_qFZKGgPAwtN_z8tUYc5vfwb-W_3x9etmLXBkfaUBbYf6TQ=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 1"/>
+  <img src="https://play-lh.googleusercontent.com/kx6DTuegtXwErsHDJuWw4BYjh5i2dEY9iEbM_jIA4TG_npcRY9IISqguI2FI_yIAK0OwMR64tUMLgl9LGU3AHw=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 2"/>
+  <img src="https://play-lh.googleusercontent.com/6JGif4fOlpGpecrvn95QuoCFs3jqvtjcBlh-81p-Pzleqlz0eaUkqUKGgkkLcZfTfaMKS-F16cuA4ZHYwi6LKQ=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 3"/>
   <br/>
-  <img src="https://play-lh.googleusercontent.com/ZkI6DeGFko-s8nDrV9H6ZLZH2bWaDUTxQAmFtiIhJbRp7SwBtwi4cJRaUW1dvFfnXr-V0PVPRfL3PQRU6Ws=w400" width="200" alt="Bongo screenshot 4"/>
-  <img src="https://play-lh.googleusercontent.com/fuxBdU1UDkbMrrQKs-E1FDXQ_romL90vHB-r6RRjo07gGy3ZPCOPO60Kiv4DSg7Du7NE9pVzgEfoy0xNRG8qEw=w400" width="200" alt="Bongo screenshot 5"/>
-  <img src="https://play-lh.googleusercontent.com/nmdkJZ7zLGadO6-bekLUEgN5nwTQFAion4Mt-o_xcdlrGywig-CQSP704yfpVYuqsq5Gwul4JowsvpfEYLbo=w400" width="200" alt="Bongo screenshot 6"/>
+  <img src="https://play-lh.googleusercontent.com/ZkI6DeGFko-s8nDrV9H6ZLZH2bWaDUTxQAmFtiIhJbRp7SwBtwi4cJRaUW1dvFfnXr-V0PVPRfL3PQRU6Ws=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 4"/>
+  <img src="https://play-lh.googleusercontent.com/fuxBdU1UDkbMrrQKs-E1FDXQ_romL90vHB-r6RRjo07gGy3ZPCOPO60Kiv4DSg7Du7NE9pVzgEfoy0xNRG8qEw=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 5"/>
+  <img src="https://play-lh.googleusercontent.com/nmdkJZ7zLGadO6-bekLUEgN5nwTQFAion4Mt-o_xcdlrGywig-CQSP704yfpVYuqsq5Gwul4JowsvpfEYLbo=w400" width="200" alt="Bongo: Gay Dating & Chat screenshot 6"/>
 </p>
 
 ## 🧱 Tech stack
@@ -55,7 +55,7 @@ Bongo is a dating and chat app for gay, bi and queer men (18+). It's built priva
 
 ## 🏗️ Architecture
 
-<p align="center"><img src="assets/architecture.svg" alt="Bongo architecture diagram" width="100%"/></p>
+<p align="center"><img src="assets/architecture.svg" alt="Bongo: Gay Dating & Chat architecture diagram" width="100%"/></p>
 
 ## 🔍 Engineering highlights
 
